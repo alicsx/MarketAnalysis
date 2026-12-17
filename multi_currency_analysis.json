@@ -8,14 +8,14 @@
                 "type": "SELL",
                 "price": 1.35023832321167,
                 "confidence_score": 100,
-                "timestamp": "2026.12.16 22:47",
+                "timestamp": "2026.12.17 02:54",
                 "trade_thesis": "Sell Plan @ 1.35024. Pro-Trend. DXY Confirms. "
             },
             {
                 "type": "BUY",
                 "price": 1.3138532638549805,
                 "confidence_score": 50,
-                "timestamp": "2026.12.16 22:47",
+                "timestamp": "2026.12.17 02:54",
                 "trade_thesis": "Buy Plan @ 1.31385. "
             }
         ]
@@ -30,17 +30,17 @@
         "trade_plans": [
             {
                 "type": "BUY",
-                "price": 158.052001953125,
+                "price": 152.89700317382812,
                 "confidence_score": 100,
-                "timestamp": "2026.12.16 22:47",
-                "trade_thesis": "Buy Plan @ 158.05200. Pro-Trend. DXY Confirms. "
+                "timestamp": "2026.12.17 02:54",
+                "trade_thesis": "Buy Plan @ 152.89700. Pro-Trend. DXY Confirms. "
             },
             {
                 "type": "BUY",
-                "price": 152.89700317382812,
+                "price": 156.39500427246094,
                 "confidence_score": 100,
-                "timestamp": "2026.12.16 22:47",
-                "trade_thesis": "Buy Plan @ 152.89700. Pro-Trend. DXY Confirms. "
+                "timestamp": "2026.12.17 02:54",
+                "trade_thesis": "Buy Plan @ 156.39500. Pro-Trend. DXY Confirms. "
             }
         ]
     },
@@ -48,17 +48,17 @@
         "trade_plans": [
             {
                 "type": "BUY",
-                "price": 1.3732600212097168,
+                "price": 1.3930200338363647,
                 "confidence_score": 100,
-                "timestamp": "2026.12.16 22:47",
-                "trade_thesis": "Buy Plan @ 1.37326. Pro-Trend. DXY Confirms. "
+                "timestamp": "2026.12.17 02:54",
+                "trade_thesis": "Buy Plan @ 1.39302. Pro-Trend. DXY Confirms. "
             },
             {
                 "type": "BUY",
-                "price": 1.3930200338363647,
+                "price": 1.4179600477218628,
                 "confidence_score": 100,
-                "timestamp": "2026.12.16 22:47",
-                "trade_thesis": "Buy Plan @ 1.39302. Pro-Trend. DXY Confirms. "
+                "timestamp": "2026.12.17 02:54",
+                "trade_thesis": "Buy Plan @ 1.41796. Pro-Trend. DXY Confirms. "
             }
         ]
     },
@@ -68,7 +68,7 @@
                 "type": "BUY",
                 "price": 0.5566998720169067,
                 "confidence_score": 50,
-                "timestamp": "2026.12.16 22:47",
+                "timestamp": "2026.12.17 02:54",
                 "trade_thesis": "Buy Plan @ 0.55670. "
             }
         ]
@@ -79,14 +79,14 @@
                 "type": "SELL",
                 "price": 1.5877900123596191,
                 "confidence_score": 75,
-                "timestamp": "2026.12.16 22:47",
+                "timestamp": "2026.12.17 02:54",
                 "trade_thesis": "Sell Plan @ 1.58779. Pro-Trend. "
             },
             {
                 "type": "BUY",
                 "price": 1.555209994316101,
                 "confidence_score": 50,
-                "timestamp": "2026.12.16 22:47",
+                "timestamp": "2026.12.17 02:54",
                 "trade_thesis": "Buy Plan @ 1.55521. "
             }
         ]
@@ -95,17 +95,17 @@
         "trade_plans": [
             {
                 "type": "BUY",
-                "price": 1.0846099853515625,
+                "price": 1.0895999670028687,
                 "confidence_score": 75,
-                "timestamp": "2026.12.16 22:47",
-                "trade_thesis": "Buy Plan @ 1.08461. Pro-Trend. "
+                "timestamp": "2026.12.17 02:54",
+                "trade_thesis": "Buy Plan @ 1.08960. Pro-Trend. "
             },
             {
                 "type": "BUY",
-                "price": 1.0895999670028687,
+                "price": 1.0899200439453125,
                 "confidence_score": 75,
-                "timestamp": "2026.12.16 22:47",
-                "trade_thesis": "Buy Plan @ 1.08960. Pro-Trend. "
+                "timestamp": "2026.12.17 02:54",
+                "trade_thesis": "Buy Plan @ 1.08992. Pro-Trend. "
             }
         ]
     },
@@ -115,14 +115,14 @@
                 "type": "SELL",
                 "price": 0.7971299886703491,
                 "confidence_score": 75,
-                "timestamp": "2026.12.16 22:47",
+                "timestamp": "2026.12.17 02:54",
                 "trade_thesis": "Sell Plan @ 0.79713. Pro-Trend. "
             },
             {
                 "type": "BUY",
                 "price": 0.7789000272750854,
                 "confidence_score": 50,
-                "timestamp": "2026.12.16 22:47",
+                "timestamp": "2026.12.17 02:54",
                 "trade_thesis": "Buy Plan @ 0.77890. "
             }
         ]
